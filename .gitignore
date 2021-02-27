@@ -83,7 +83,6 @@ celerybeat-schedule
 *.sage.py
 
 # dotenv
-.env
 
 # virtualenv
 .venv
@@ -104,5 +103,6 @@ ENV/
 .mypy_cache/
 
 # IDE settings
-.vscode/
 .idea/
+config.bat
+node_modules
